@@ -1,1 +1,11 @@
-testing
+Monday 9/21:
+Implemented Python code to programmatically create mock data for testing our app.
+
+Tuesday 9/22:
+Added additional functionality and polished the code to create mock data.
+
+Thursday 9/24:
+Worked on Section 3 of the SRS v1.
+
+Friday 9/25:
+Worked on formatting the SRS v1.
