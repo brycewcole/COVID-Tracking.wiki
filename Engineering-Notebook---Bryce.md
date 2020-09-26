@@ -1,1 +1,5 @@
-test
+- Created Barebones App.
+- Designed and Created flexible format doc.
+- Create python script to convert Instagram likes and messages into specified format.
+- Created a simple design mockup to help visualize what we might want to app to look like.
+- Wrote section 2 and helped on section 3 on SRS.
