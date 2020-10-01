@@ -9,3 +9,6 @@ Worked on Section 3 of the SRS v1.
 
 Friday 9/25:
 Worked on formatting the SRS v1.
+
+Wednesday 9/30:
+Worked on SDS V1 document.
