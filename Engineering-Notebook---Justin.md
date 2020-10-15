@@ -12,3 +12,9 @@ Worked on formatting the SRS v1.
 
 Wednesday 9/30:
 Worked on SDS V1 document.
+
+Wednesday 10/14:
+Worked on adding bottom navigation bar to app as well as modularizing the current code.
+
+Thursday 10/15: 
+Final touches and testing of bottom navigation bar.
