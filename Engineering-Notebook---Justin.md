@@ -1,3 +1,5 @@
+# Personal Contributions
+
 Monday 9/21:
 Implemented Python code to programmatically create mock data for testing our app.
 
@@ -18,3 +20,8 @@ Worked on adding bottom navigation bar to app as well as modularizing the curren
 
 Thursday 10/15: 
 Final touches and testing of bottom navigation bar.
+
+
+# Standup Meeting Outline
+
+Tuesday 10/20:
