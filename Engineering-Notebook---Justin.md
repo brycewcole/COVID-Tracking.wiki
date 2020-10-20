@@ -22,6 +22,7 @@ Thursday 10/15:
 Final touches and testing of bottom navigation bar.
 
 
+
 # Standup Meeting Outline
 
-Tuesday 10/20:
+Tuesday 10/20: Improve the UI of the app to help increase functionality and usability. Add more tabs to navigation bar.
