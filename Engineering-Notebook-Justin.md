@@ -34,5 +34,6 @@
 
 - Thursday 10/22:
   - Worked on trying to display the ego network results to the user.
-  - Going to continue working on that after communicating issues with team.
+  - Communicated issues with team.
+  - Issue with find file path was solved once Bryce moved the algorithm to the app.
   - Next will work on Sprint 2 Deliverables.
