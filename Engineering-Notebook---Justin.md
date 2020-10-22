@@ -21,7 +21,11 @@
 - Thursday 10/15:
   - Final touches and testing of bottom navigation bar.
 
-
+- Wednesday 10/21: 4.5 hours
+  - Worked on displaying the calculated ego network to the user from a JSON file.
+    - Tried to display the data to a ListView.
+    - Had difficulties getting the file path from the emulator.
+    - Had difficulties with transferring data from JSON to UI due to the JSON file lacking tags.
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
@@ -29,4 +33,6 @@
   - Add more tabs to navigation bar for future pages that will be added.
 
 - Thursday 10/22:
-  - ...
+  - Worked on trying to display the ego network results to the user.
+  - Going to continue working on that after communicating issues with team.
+  - Next will work on Sprint 2 Deliverables.
