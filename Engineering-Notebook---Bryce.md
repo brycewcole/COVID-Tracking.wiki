@@ -6,6 +6,10 @@
 - Created V1 of the algorithm.
 - Improved on the initial iteration of the algorithm by adding log based decay.
 - Created a script that integrates snapchat pictures and videos into the data calculations.
-
+## Thur 10/22
 - Moved the algorithm into flutter
+- Added AlgoResult Type
 - Created and wired the calculate button to run the algorithm.
+## Tue 10/27
+- Added list view when clicking on a pyramid level.
+- Cleaned up some code.
