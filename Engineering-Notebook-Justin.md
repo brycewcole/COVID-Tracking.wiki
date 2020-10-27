@@ -37,3 +37,10 @@
   - Communicated issues with team.
   - Issue with find file path was solved once Bryce moved the algorithm to the app.
   - Next will work on Sprint 2 Deliverables.
+
+- Tuesday 10/27:
+  - App has had polishing.
+  - Show rough draft of sprint demo for Thursday.
+
+- Thursday 10/29
+  - Sprint 2 Demo!
