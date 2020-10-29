@@ -1,13 +1,13 @@
 # **9/3/2020**
-The first day of creating group chats and invite all of the team members to know each other more.
+* The first day of creating group chats and invite all of the team members to know each other more.
 
 # **9/4/2020**
-First meeting. Talking in general about the project and what we can do about it. Also, know more about the team members so we can share the work perfectly to start working on the project.
-Total time: 2 hours 
+* First meeting. Talking in general about the project and what we can do about it. Also, know more about the team members so we can share the work perfectly to start working on the project.
+* Total time: 2 hours 
 
 # **9/7/2020**
-Meeting with “customer” Dr.Akbas to know about the project itself and what we can do in the Github.
-Total time: 2 hours 
+* Meeting with “customer” Dr.Akbas to know about the project itself and what we can do in the Github.
+* Total time: 2 hours 
 
 # **9/8/2020**
 Total time: 2 hours 
