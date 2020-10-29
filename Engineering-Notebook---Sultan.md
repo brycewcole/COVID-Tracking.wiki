@@ -1,4 +1,4 @@
-# # **9/3/2020**
+# **9/3/2020**
 * The first day of creating group chats and invite all of the team members to know each other more.
 
 # **9/4/2020**
@@ -36,24 +36,30 @@ Working on the SDD
 * Total time: 2 hours 
 
 # **10/13/2020**
-* Sending an email to Dr. Akbas to let him knows what we are working on 
+* Sending an email to Dr. Akbas to let him knows what we are working on. 
 * Total time: 30 minutes 
 
 # **10/14/2020**
 * A quick meeting with the team project and give an update of what we are working on.
 * Total time: 1 hour
 
-# **10/15/2020**
-* Working on the lunching page for the project.
+# # **10/15/2020**
+* Working on the application.
+* I will do five screens: 
+•	Launching Screen
+•	Homepage
+•	Learn More
+•	Screen Learn More for positive
+•	Screen Learn More for Negative
 * Total time: 1 hour
 
-# **10/20/2020**
+# # **10/20/2020**
 * Normal meeting.
-* Working on the project.
+* Working on the application page.
 * Find some errors in the code.
-* Total time: 1 hour 
+* Total time: 2 hour 
 
-# **10/21/2020**
+# # **10/21/2020**
 * Meeting with the team.
 * Update of what we are working on.
 * Fixed the errors.
