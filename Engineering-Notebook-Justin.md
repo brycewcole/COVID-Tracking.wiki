@@ -27,6 +27,19 @@
     - Had difficulties getting the file path from the emulator.
     - Had difficulties with transferring data from JSON to UI due to the JSON file lacking tags.
 
+- Monday 10/26: 2 hours
+  - Updated the SRS based on feedback from Version 1.
+
+- Tuesday 10/27: 1.5 hours
+  - Updated the SDS based on feedback from Version 1.
+
+- Wednesday 10/28: 1 hour
+  - Created the presentation and slides.
+
+- Thursday 10/29: 1 hour
+  - Worked with the team on final updates to the presentation.
+
+
 # Standup Meeting Outline
 - Tuesday 10/20: 
   - Improve the UI of the app to help increase functionality and usability. 
