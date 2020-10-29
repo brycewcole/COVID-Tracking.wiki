@@ -73,7 +73,7 @@ Working on the SDD
 # **10/27/2020**
 * Working on the code.
 * Almost done with the screen pages.
-Some screenshot of the pages.
+* Some screenshot of the pages.
 * https://ibb.co/tQ44xf7
 * https://ibb.co/k5hfxYh
 * https://ibb.co/Nxfjr5r
