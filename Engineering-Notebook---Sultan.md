@@ -63,10 +63,10 @@ Working on the SDD
 * Total time: 1 hour
 
 # **10/20/2020**
-Normal meeting.
-Working on the project.
-Find some errors in the code.
-Total time: 1 hour 
+* Normal meeting.
+* Working on the project.
+* Find some errors in the code.
+* Total time: 1 hour 
 
 # **10/21/2020**
 * Meeting with the team.
