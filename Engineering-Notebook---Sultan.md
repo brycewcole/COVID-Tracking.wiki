@@ -68,6 +68,6 @@ Working on the SDD
 * Working on the code.
 * Total time: 2 hour
 
-# **10/29/2020**
-* Working on sprint 2 (Demo).
-* Total time:1 hour
+## # **10/29/2020**
+## * Working on sprint 2 (Demo).
+## * Total time:1 hour
