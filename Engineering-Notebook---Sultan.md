@@ -1,4 +1,4 @@
-# **9/3/2020**
+# # **9/3/2020**
 * The first day of creating group chats and invite all of the team members to know each other more.
 
 # **9/4/2020**
