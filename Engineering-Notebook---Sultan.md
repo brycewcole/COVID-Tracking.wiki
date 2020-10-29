@@ -69,5 +69,5 @@ Working on the SDD
 * Total time: 2 hour
 
 # **10/29/2020**
-* Work on the project to submit the draft.
+* Workin on sprint 2 (Demo).
 * Total time:1 hour
