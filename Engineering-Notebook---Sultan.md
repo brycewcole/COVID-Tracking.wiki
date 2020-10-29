@@ -43,7 +43,8 @@ Working on the SDD
 * A quick meeting with the team project and give an update of what we are working on.
 * Total time: 1 hour
 
-# # **10/15/2020**
+# **10/15/2020**
+# Standup Meeting
 * Working on the application.
 * I will do five screens: 
 * Launching Screen
@@ -53,13 +54,15 @@ Working on the SDD
 * Screen Learn More for Negative
 * Total time: 1 hour
 
-# # **10/20/2020**
+# **10/20/2020**
+# Standup Meeting
 * Normal meeting.
 * Working on the application page.
 * Find some errors in the code.
 * Total time: 2 hour 
 
-# # **10/21/2020**
+# **10/21/2020**
+# Standup Meeting
 * Meeting with the team.
 * Update of what we are working on.
 * Fixed the errors.
@@ -71,6 +74,7 @@ Working on the SDD
 * Total time: 1 hour 
 
 # **10/27/2020**
+# Standup Meeting
 * Working on the code.
 * Almost done with the screen pages.
 * Some screenshot of the pages.
