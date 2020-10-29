@@ -25,11 +25,11 @@ Total time: 2 hours
 Total time: 2 hours 
 
 # **9/25/2020**
-* Submitted the srs 
+* Submitted the srs.
 * Total time: 30 minutes 
 
 # **9/29/2020**
-Working on the sdd
+Working on the SDD
 * Split the work on the new version of the project 
 * Total time: 1 hour
 
@@ -63,13 +63,25 @@ Working on the sdd
 * Total time: 1 hour
 
 # **10/20/2020**
+Normal meeting.
+Working on the project.
+Find some errors in the code.
 Total time: 1 hour 
+
+# **10/21/2020**
+* Meeting with the team.
+* Update of what we are working on.
+* Fixed the errors.
+* Facing some issues in the Flutter.
+* Total time: 3 hours
 
 # **10/22/2020**
-Total time: 1 hour 
+* Normal meeting
+* Total time: 1 hour 
 
 # **10/27/2020**
-Total time: 1 hour
+* Working on the code.
+* Total time: 2 hour
 
 # **10/29/2020**
 * Work on the project to 
