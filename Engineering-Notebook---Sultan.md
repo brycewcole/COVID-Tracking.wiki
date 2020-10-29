@@ -46,11 +46,11 @@ Working on the SDD
 # # **10/15/2020**
 * Working on the application.
 * I will do five screens: 
-•	Launching Screen
-•	Homepage
-•	Learn More
-•	Screen Learn More for positive
-•	Screen Learn More for Negative
+* Launching Screen![](https://ibb.co/tQ44xf7)
+* Homepage
+* Learn More
+* Screen Learn More for positive
+* Screen Learn More for Negative
 * Total time: 1 hour
 
 # # **10/20/2020**
