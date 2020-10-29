@@ -9,21 +9,6 @@
 * Meeting with “customer” Dr.Akbas to know about the project itself and what we can do in the Github.
 * Total time: 2 hours 
 
-# **9/8/2020**
-Total time: 2 hours 
-
-# **9/11/2020**
-Total time: 2 hours 
-
-# **9/15/2020**
-Total time: 1 hour 
-
-# **9/18/2020**
-Total time: 2 hours
- 
-# **9/22/2020**
-Total time: 2 hours 
-
 # **9/25/2020**
 * Submitted the srs.
 * Total time: 30 minutes 
@@ -84,5 +69,5 @@ Working on the SDD
 * Total time: 2 hour
 
 # **10/29/2020**
-* Work on the project to 
+* Work on the project to submit the draft.
 * Total time:1 hour
