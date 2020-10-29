@@ -25,52 +25,52 @@ Total time: 2 hours
 Total time: 2 hours 
 
 # **9/25/2020**
-Submitted the srs 
-Total time: 30 minutes 
+* Submitted the srs 
+* Total time: 30 minutes 
 
 # **9/29/2020**
 Working on the sdd
-Split the work on the new version of the project 
-Total time: 1 hour
+* Split the work on the new version of the project 
+* Total time: 1 hour
 
 # **10/1/2020**
-Working on the SDS and make it ready to submit it.
-Total time: 1 hour 
+* Working on the SDS and make it ready to submit it.
+* Total time: 1 hour 
 
 # **10/6/2020**
-Start sprint 2
-Share some information about the project 
-Create new tasks to start on
-What supposed to see in the v2 demo 
-Total time: 1 hour 
+* Start sprint 2
+* Share some information about the project 
+* Create new tasks to start on
+* What supposed to see in the v2 demo 
+* Total time: 1 hour 
 
 # **10/8/2020**
-Normal meeting 
-Focus on the eng note
-Working on the CDC guideline page 
-Total time: 2 hours 
+* Normal meeting 
+* Focus on the eng note
+* Working on the CDC guideline page 
+* Total time: 2 hours 
 
 # **10/13/2020**
-Sending an email to Dr. Akbas to let him knows what we are working on 
-Total time: 30 minutes 
+* Sending an email to Dr. Akbas to let him knows what we are working on 
+* Total time: 30 minutes 
 
 # **10/14/2020**
-A quick meeting with the team project and give an update of what we are working on 
-Total time: 1 hour
+* A quick meeting with the team project and give an update of what we are working on.
+* Total time: 1 hour
 
 # **10/15/2020**
-Working on the lunching page for the project.
-Total time: 1 hour
+* Working on the lunching page for the project.
+* Total time: 1 hour
 
 # **10/20/2020**
-Total time:
+Total time: 1 hour 
 
 # **10/22/2020**
-Total time:
+Total time: 1 hour 
 
 # **10/27/2020**
-Total time:
+Total time: 1 hour
 
 # **10/29/2020**
-Work on the project to 
-Total time:
+* Work on the project to 
+* Total time:1 hour
