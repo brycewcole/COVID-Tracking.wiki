@@ -1,0 +1,76 @@
+**9/3/2020**
+The first day of creating group chats and invite all of the team members to know each other more.
+
+**9/4/2020**
+First meeting. Talking in general about the project and what we can do about it. Also, know more about the team members so we can share the work perfectly to start working on the project.
+Total time: 2 hours 
+
+**9/7/2020**
+Meeting with “customer” Dr.Akbas to know about the project itself and what we can do in the Github.
+Total time: 2 hours 
+
+**9/8/2020**
+Total time: 2 hours 
+
+**9/11/2020**
+Total time: 2 hours 
+
+**9/15/2020**
+Total time: 1 hour 
+
+Total time: 2 hours 
+**9/18/2020**
+
+Total time: 2 hours 
+**9/22/2020**
+
+Total time: 2 hours 
+**9/25/2020**
+Submitted the srs 
+Total time: 30 minutes 
+
+**9/29/2020**
+Working on the sdd
+Split the work on the new version of the project 
+Total time: 1 hour
+
+**10/1/2020**
+Working on the SDS and make it ready to submit it.
+Total time: 1 hour 
+
+**10/6/2020**
+Start sprint 2
+Share some information about the project 
+Create new tasks to start on
+What supposed to see in the v2 demo 
+Total time: 1 hour 
+
+**10/8/2020**
+Normal meeting 
+Focus on the eng note
+Working on the CDC guideline page 
+Total time: 2 hours 
+
+**10/13/2020**
+Sending an email to Dr. Akbas to let him knows what we are working on 
+Total time: 30 minutes 
+**10/14/2020**
+A quick meeting with the team project and give an update of what we are working on 
+Total time: 1 hour
+
+**10/15/2020**
+Working on the lunching page for the project.
+Total time: 1 hour
+
+**10/20/2020**
+Total time:
+
+**10/22/2020**
+Total time:
+
+**10/27/2020**
+Total time:
+
+**10/29/2020**
+Work on the project to 
+Total time:
