@@ -1,7 +1,7 @@
-**9/3/2020**
+# **9/3/2020**
 The first day of creating group chats and invite all of the team members to know each other more.
 
-**9/4/2020**
+# **9/4/2020**
 First meeting. Talking in general about the project and what we can do about it. Also, know more about the team members so we can share the work perfectly to start working on the project.
 Total time: 2 hours 
 
