@@ -74,9 +74,9 @@ Working on the SDD
 * Working on the code.
 * Almost done with the screen pages.
 Some screenshot of the pages.
-https://ibb.co/tQ44xf7
-https://ibb.co/k5hfxYh
-https://ibb.co/Nxfjr5r
+* https://ibb.co/tQ44xf7
+* https://ibb.co/k5hfxYh
+* https://ibb.co/Nxfjr5r
 * Total time: 2 hour
 # **10/29/2020**
 * Working on sprint 2 (Demo).
