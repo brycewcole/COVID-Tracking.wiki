@@ -57,3 +57,8 @@
 
 - Thursday 10/29
   - Sprint 2 Demo!
+
+- Tuesday 11/03
+  - Go over what we talked about during sprint retrospective.
+  - Feedback about our demo from Thursday.
+  - Our next steps for Sprint 3.
