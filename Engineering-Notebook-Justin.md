@@ -39,6 +39,9 @@
 - Thursday 10/29: 1 hour
   - Worked with the team on final updates to the presentation.
 
+- Thursday 11/05: .5 hour
+  - Worked with team to troubleshoot Android Studio and GitHub issues.
+
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
@@ -62,3 +65,7 @@
   - Go over what we talked about during sprint retrospective.
   - Feedback about our demo from Thursday.
   - Our next steps for Sprint 3.
+
+- Thursday 11/05
+  - What we have done: debugging, solving issues, helping get Sultan's code working
+  - What we are doing next: my task = working on the Test Plan which is due next class
