@@ -1,15 +1,95 @@
-- Created Barebones App.
-- Designed and Created flexible format doc.
-- Create python script to convert Instagram likes and messages into specified format.
-- Created a simple design mockup to help visualize what we might want to app to look like.
-- Wrote section 2 and helped on section 3 on SRS.
-- Created V1 of the algorithm.
-- Improved on the initial iteration of the algorithm by adding log based decay.
-- Created a script that integrates snapchat pictures and videos into the data calculations.
-## Thur 10/22
-- Moved the algorithm into flutter
-- Added AlgoResult Type
-- Created and wired the calculate button to run the algorithm.
+## 9/17
+- Initial App Build.
+  - Nothing more than a blank screen that says COIVD Tracking.
+  - This should provide a good base to build off of.
+- Finished the data standard for universal entry.
+  - Our COVID-19 Tracking app deals with data from an ever expanding pool of data sources. In order to properly analyse all this incoming data we need to have a singular format that all data is in.
+  - See data_standard.md for more info.
+## 9/22
+- Created the instagram_parser.py file.
+  - This should read in the directory of the instagram data and generate a list of UniversalEntry.
+  - instagram_parser.py supports reading:
+    * instagram_like
+    * instagram_direct_message
+    * instagram_group_message
+- Created a simple mockup of our idea for the UI \
+![](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/app_mockup_capture_v1.png)
+## 9/25
+- Submitted SRS.
+  - Wrote section 2 and helped on section 3 on SRS.
+## 9/29
+- Created Algo V1
+  - Ranks the users based on the sum(simple weight - timeDecay).
+  - ![Algo V1 Results](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/v1_log.png)\
+Y Axis is the log score, X Axis is the rank.
+## 10/6
+- Created Algo V2
+  - Small improvements from V1 due to more accurate time decay.
+  - Decay is now log based, which is similar to the method used in the paper.
+  ![Algo V2 Results](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/v2_dif.png)\
+Red is V1 Blue is V2
+## 10/13
+- Created the snapchat_parser.py file.
+  - This should read in the directory of the snapchat data and generate a list of UniversalEntry.
+  - snapchat_parser.py supports reading:
+    * snapchat_got_image
+    * snapchat_got_video
+    * snapchat_got_other
+    * snapchat_sent_image
+    * snapchat_sent_video
+    * snapchat_sent_other
+## 10/20
+- Added the algorithm to dart code.
+  - Just call the calculate method with the json data as a parameter.
+  - The method will return Map<String, double> that represent users and their scores.
+## 10/22
+- Added a UniversalEntry class.
+  - This is used to represent the UniversalEntry type that is read in from a json file.
+  - It can be created from the default constructor `UniversalEntry(this.source, this.person, this.time, this.type);` or using the `UniversalEntry.fromJson` method that creates it directly from a json element.
+- Glued a lot of parts together and created a calculate button to launch everything.
+## 10/25
+- Added level classifying.
+  - Right now the classification is just based on a percentage of the score.
+  - While this is *fine* for a first iteration, a better algorithm would improve it a lot.
+  - Maybe some sort of AI solution?
+- Added an AlgoResult class.
+  - This should improve code readability and conciseness.
+  - This essentially replaces the `Map<String, dynamic>` that was used elsewhere to represent the same type. \
+    `AlgoResult(this.name, this.score, this.level);`
 ## Tue 10/27
 - Added list view when clicking on a pyramid level.
-- Cleaned up some code.
+  - Now clicking on a level in the pyramid directs you to a new page contained in **people_list_page.dart**.
+  - This new page contains a list view of the people in the level.
+  - The constructor for the page widget is modular to allow for one class to work for all levels. This is accomplished by passing the people array, title, and accent color in. `PeopleListPage(this.people, this.title, this.accentColor);`
+- Created the PyramidLayer class to modularize the layer creation code.
+  - This increases the conciseness and readability of the **pyramid_page.dart** file.
+  - The PyramidLayer takes in the level, title, number of people, width, accentColor, and function to perform on click. \
+    `PyramidLayer(this.level, this.title, this.number, this.width, this.accentColor, this.onClick);`
+- Added the anonymise.py file.
+  - A big issue we run into when presenting or sharing the results is privacy. By nature this data can be very sensitive and it would be unprofessional to share it. That being said the best data is real data, and mock data would require too much work to properly utilize.
+  - anonymise takes in a json file containing out UniversalEntry data and hashes the usernames. This keeps the integrity of the data but hides the sensitive data.
+- Added a popup when data is successfully uploaded.
+## Fri 10/30
+- Added the Edit Weights page.
+  - The weights have always been read in from a json file that was included in the assets folder. Now the app generates a list from the json folder for the user to see.
+  - Clicking on a weight in the list creates a popup that allows you to drag a slider to change the value.
+  - Editing a weight creates a new json file called **custom_weights.json** in the application documents directory. This allows us to revert back to the default weights.
+- Added a reset button to the weights page.
+  - Like mentioned above this takes advantage of the custom weights list and the default list bundled with the assets.
+  - When clicked the button simply deletes the custom weights file (if it exists) and then updates the state to redraw the widget tree.
+## Wed 11/3
+- Added two parser objects, InstagramParser and Snapchat Parser.
+  - When **format** is called these objects take in a path to a directory or file with data and output a list of our **UniversalEntry** data type.
+  - Both of these inherit from the abstract Parser class. This should allow for more flexibility when creating a parser system.
+  - Both are direct conversions from the python files so they should work, but more testing will be required when the rest of the parser system gets implemented.
+## Thur 11/5
+- Cached algo result into a file **lastCalculatedAlgo.json**
+  - The result is stored in the platform ambiguous Application Document Directory.
+  - This is similar to the design we used to store uploaded data.
+- Merged the pyramid_page and display_page.
+  - Both pages had very little information to show, so it made sense to combine them.
+  - Now if there is a cached version of the algo results it will display automatically on the display page.
+- Added animations to changing pages on the bottom navigation bar.
+  - It now uses the **Ease In** animation type
+- Removed some small errors that came when importing Sultans welcome screen app.
+
