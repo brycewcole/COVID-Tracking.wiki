@@ -42,6 +42,9 @@
 - Thursday 11/05: .5 hour
   - Worked with team to troubleshoot Android Studio and GitHub issues.
 
+- Monday 11/09: 4 hours
+  - Worked on the Test Plan v1.
+
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
@@ -58,14 +61,18 @@
   - App has had polishing.
   - Show rough draft of sprint demo for Thursday.
 
-- Thursday 10/29
+- Thursday 10/29:
   - Sprint 2 Demo!
 
-- Tuesday 11/03
+- Tuesday 11/03:
   - Go over what we talked about during sprint retrospective.
   - Feedback about our demo from Thursday.
   - Our next steps for Sprint 3.
 
-- Thursday 11/05
+- Thursday 11/05:
   - What we have done: debugging, solving issues, helping get Sultan's code working
   - What we are doing next: my task = working on the Test Plan which is due next class
+
+- Tuesday 11/10:
+  - Questions about Test Plan. (Execution Plan, will we get feedback)
+  - Going forward what are we doing next - polishing the UI
