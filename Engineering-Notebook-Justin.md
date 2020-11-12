@@ -45,6 +45,20 @@
 - Monday 11/09: 4 hours
   - Worked on the Test Plan v1.
 
+- Wednesday 11/11: 1 hour
+  - Researched how to do animations in Flutter. I found that there are many different animation widgets in Flutter so I researched the different types 
+    and which would work best for what I wanted to do, which was to create an interesting, smooth transition animation for when the user opens the app. I 
+    found that the AnimatedCrossFade widget should work best. It is a widget that fades from one widget to another and is commonly used for opening 
+    animations. In this case when the user opens the app the animation will trigger, it will begin on a welcome screen and then fade to the home page of 
+    the app.
+
+- Thursday 10/12: .5 hour
+  - Reworked and upgraded the layout of the README file. I looked at the deliverables of the project and saw that one was the README file so I updated 
+    the layout of our README file to include more headings such as table of contents, description, how the app works (technically and how the user 
+    operates the app), how to install the app, how to download your data to be used with the app, and author information. I also integrated more of the 
+    markdown format to add the table of contents that the reader can click on to take them to the section and improved the overall style of the document. 
+    This document will need more work however, most of what I changed was just the layout, next the content must be overhauled and added.
+
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
@@ -76,3 +90,9 @@
 - Tuesday 11/10:
   - Questions about Test Plan. (Execution Plan, will we get feedback)
   - Going forward what are we doing next - polishing the UI
+
+- Thursday 10/12:
+  - Went over the feedback for our SRS and SDS.
+  - What everyone is doing. I have been working on the intro animation and README. In the future I will finish the animation, add content to the README, 
+    and then add a tab to the app that instructs the user on how to use the app. After that I will then most likely focus on documentation and any 
+    outstanding features/additions that are on the project board.
