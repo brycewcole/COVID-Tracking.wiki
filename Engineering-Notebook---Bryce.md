@@ -19,14 +19,14 @@
   - Wrote section 2 and helped on section 3 on SRS.
 ## 9/29
 - Created Algo V1
-  - Ranks the users based on the sum(simple weight - timeDecay).
-  - ![Algo V1 Results](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/v1_log.png)\
+  - Ranks the users based on the sum(simple weight - timeDecay). \
+![Algo V1 Results](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/v1_log.png)\
 Y Axis is the log score, X Axis is the rank.
 ## 10/6
 - Created Algo V2
   - Small improvements from V1 due to more accurate time decay.
-  - Decay is now log based, which is similar to the method used in the paper.
-  ![Algo V2 Results](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/v2_dif.png)\
+  - Decay is now log based, which is similar to the method used in the paper. \
+![Algo V2 Results](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/v2_dif.png)\
 Red is V1 Blue is V2
 ## 10/13
 - Created the snapchat_parser.py file.
@@ -100,10 +100,10 @@ Red is V1 Blue is V2
   - The actual parsing is done in InstagramParser and SnapchatParser, both of which extend the Parser object. This allows more modular approach to the parsing UI. 
   - Two buttons have been added, one for uploading snapchat and one for uploading instagram data. when clicked they create a new parser object, then call open file picker to pick a directory. From there appendEntries is called, which parses the data then loads, appends and saves the new data to *lastUploadedData.json*.
   - This system should provide modularity going forward, allowing us to easily add new data sources.
--  Data source List
-  ![](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/data_sources_screenshot.png)
+- Data source List 
   - It is a little confusing to not know what data you have uploaded already. To counteract that I made a list view that shows which sources you have already uploaded. 
-  - This list updates dynamically when you add more data. It also includes a trash can icon to delete data but it is not implemented yet.
+  - This list updates dynamically when you add more data. It also includes a trash can icon to delete data but it is not implemented yet. \
+![](https://github.com/TrackSpike/COVID-Tracking/blob/master/mock_data/AlgoPics/data_souces_screenshot.png?raw=true) 
 - Bug Fixes
   - Moved file picker functionality into data upload page. This improves the flow of the program, no need for a whole new page.
   - Canceling file picker would crash app. Returning null would crash the app, now it checks for null and just returns early if the user didn't pick anything.  
