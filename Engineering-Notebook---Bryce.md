@@ -93,3 +93,18 @@ Red is V1 Blue is V2
   - It now uses the **Ease In** animation type
 - Removed some small errors that came when importing Sultans welcome screen app.
 
+## Sat 11/14
+- Integration of a proper parsing system.
+  - Previously the parsing of data from the downloaded json files to our Universal Entry format was done in python.
+  - Now that code has been moved over and a UI has been built around it.
+  - The actual parsing is done in InstagramParser and SnapchatParser, both of which extend the Parser object. This allows more modular approach to the parsing UI. 
+  - Two buttons have been added, one for uploading snapchat and one for uploading instagram data. when clicked they create a new parser object, then call open file picker to pick a directory. From there appendEntries is called, which parses the data then loads, appends and saves the new data to *lastUploadedData.json*.
+  - This system should provide modularity going forward, allowing us to easily add new data sources.
+-  Data source List
+  ![](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/mock_data/AlgoPics/data_sources_screenshot.png)
+  - It is a little confusing to not know what data you have uploaded already. To counteract that I made a list view that shows which sources you have already uploaded. 
+  - This list updates dynamically when you add more data. It also includes a trash can icon to delete data but it is not implemented yet.
+- Bug Fixes
+  - Moved file picker functionality into data upload page. This improves the flow of the program, no need for a whole new page.
+  - Canceling file picker would crash app. Returning null would crash the app, now it checks for null and just returns early if the user didn't pick anything.  
+
