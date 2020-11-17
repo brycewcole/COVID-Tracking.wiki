@@ -52,13 +52,25 @@
     animations. In this case when the user opens the app the animation will trigger, it will begin on a welcome screen and then fade to the home page of 
     the app.
 
-- Thursday 10/12: .5 hour
+- Thursday 11/12: .5 hour
   - Reworked and upgraded the layout of the README file. I looked at the deliverables of the project and saw that one was the README file so I updated 
     the layout of our README file to include more headings such as table of contents, description, how the app works (technically and how the user 
     operates the app), how to install the app, how to download your data to be used with the app, and author information. I also integrated more of the 
     markdown format to add the table of contents that the reader can click on to take them to the section and improved the overall style of the document. 
     This document will need more work however, most of what I changed was just the layout, next the content must be overhauled and added.
 
+- Saturday 11/14: 1 hour
+  - Worked on README and help page documentation.
+
+- Monday 11/16: 2 hours
+  - Attempted to work on the opening animation for the app but ran into numerous bugs with my project. Most of the bugs were Android specific and I 
+    believe were partly caused because we are developing this project with some people using Windows/Android and others using Mac/Apple. I was able to 
+    fix these issues by updating different versions associated with the gradle files and various related fixes. I then ran into a major bug with the 
+    project. The upload data page would crash with error if the data was null. To fix this we will need to catch the error if data is null.
+
+- Tuesday 11/17: .25 hour
+  - Spoke with the team about the bug I was having, Jonah then discovered that he also had the bug if he uninstalled his app and tried to reinstall it. 
+    This allows us to know the bug isn't just on my end and is replicable.
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
@@ -91,8 +103,11 @@
   - Questions about Test Plan. (Execution Plan, will we get feedback)
   - Going forward what are we doing next - polishing the UI
 
-- Thursday 10/12:
+- Thursday 11/12:
   - Went over the feedback for our SRS and SDS.
   - What everyone is doing. I have been working on the intro animation and README. In the future I will finish the animation, add content to the README, 
     and then add a tab to the app that instructs the user on how to use the app. After that I will then most likely focus on documentation and any 
     outstanding features/additions that are on the project board.
+
+- Tuesday 11/17:
+  - Went over what I have been doing. Working on the README and help page documentation. Tried to work on animation but ran into bug.
