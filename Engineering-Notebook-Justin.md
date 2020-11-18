@@ -72,6 +72,13 @@
   - Spoke with the team about the bug I was having, Jonah then discovered that he also had the bug if he uninstalled his app and tried to reinstall it. 
     This allows us to know the bug isn't just on my end and is replicable.
 
+- Wednesday 11/18: .5 hour
+  - Fixed bug that wouldn't allow the button on pyramid_page.dart to have height and width parameters. Fixed this by giving the parameters to the 
+    container that the button was wrapped in.
+  - Pushed my android sdk specific bug fixes that related to sdk version to master. The sdk versions in build.gradle and gradle-wrapper.properties had to 
+    be upgraded to a better version that works with the file_picker plugin.
+
+
 # Standup Meeting Outline
 - Tuesday 10/20: 
   - Improve the UI of the app to help increase functionality and usability. 
