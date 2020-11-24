@@ -78,6 +78,14 @@
   - Pushed my android sdk specific bug fixes that related to sdk version to master. The sdk versions in build.gradle and gradle-wrapper.properties had to 
     be upgraded to a better version that works with the file_picker plugin.
 
+- Monday 11/23: 2 hours
+  - Added more help pages to the help tab.
+  - Added content to the help tab along with formatting of the text.
+
+- Tuesday 11/24: 3 hours
+  - Finished adding content to the help pages.
+  - Added content to the README of the GitHub repository such as how to use, how to install, description.
+
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
@@ -118,3 +126,8 @@
 
 - Tuesday 11/17:
   - Went over what I have been doing. Working on the README and help page documentation. Tried to work on animation but ran into bug.
+
+- Thursday 11/24:
+  - Had our final standup meeting.
+  - Retrospective of our team and project so far.
+  - Questions we have before the final push to end the class.
