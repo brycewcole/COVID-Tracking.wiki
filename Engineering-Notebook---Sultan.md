@@ -88,7 +88,9 @@ Working on the SDD
 * Total time:1 hour
 
 # **11/3/2020**
-> Having some issues in the code. It says that some files are missing.
+
+***
+Having some issues in the code. It says that some files are missing.
 > Start to create another logo icon for the application.
 
 * Total time:1 hour
