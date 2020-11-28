@@ -77,11 +77,18 @@ Working on the SDD
 # Standup Meeting
 * Working on the code.
 * Almost done with the screen pages.
-* Some screenshot of the pages.
+* Some screenshots of the pages.
 * https://ibb.co/tQ44xf7
 * https://ibb.co/k5hfxYh
 * https://ibb.co/Nxfjr5r
 * Total time: 2 hour
+
 # **10/29/2020**
 * Working on sprint 2 (Demo).
+* Total time:1 hour
+
+# **11/3/2020**
+> Having some issues in the code. It says that some files are missing.
+> Start to create another logo icon for the application.
+
 * Total time:1 hour
