@@ -89,13 +89,46 @@ Working on the SDD
 
 # **11/3/2020**
 * Meeting with professor Akbas.
-* Having some issues in the code. It says that some files are missing.
-* Start to create another logo icon for the application.
+* Fixed some issues in the code. It says that some files are missing.
+* Started to create another logo icon for the application.
 * Total time:3 hours
 
 # **11/5/2020**
-* Normal meeting.
-* I fixed the errors in the code where it shows that there are some files missing.
-The issue was, I have to download the whole project again.
+# Standup Meeting
+- I fixed the errors in the code where it shows that there are some files missing.
+  - The issue was, I have to download the whole project again.
 * Working on the logo.
 * Total time:4 hours
+
+# **11/10/2020**
+# Standup Meeting
+* Some Feedback on how we can improve the application in the future.
+* The code worked fine with almost no errors.
+* Found some creative logo for the application.
+* Total time:4 hours
+
+# **11/12/2020**
+* Tried to improve the code and gave it the final touches.
+* Almost donne with the icon.
+* Total time:2 hours
+
+# **11/16/2020**
+# Standup Meeting
+* Done with integrated the code.
+* The code run smothily without any errors.
+* Added two pages in the Larn More page.
+- What you have to do:
+  - If you confirmed Positive Covid-19.
+  - If you confirmed Negative Covid-19.
+* Total time:4 hours
+
+# **11/19/2020**
+* Done with the icon.
+* Normal meeting
+* Total time:2 hours
+
+# **11/24/2020**
+* Cheched what we have done so far.
+* The code is finalized.
+* Total time:1 hour
+
