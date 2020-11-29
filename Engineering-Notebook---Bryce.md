@@ -108,3 +108,22 @@ Red is V1 Blue is V2
   - Moved file picker functionality into data upload page. This improves the flow of the program, no need for a whole new page.
   - Canceling file picker would crash app. Returning null would crash the app, now it checks for null and just returns early if the user didn't pick anything.  
 
+## 11/17
+- Quick bug fix.
+  - There was an issue if the uploaded data was *null* not empty. 
+  - This was only seen by first time users so I didn't catch it initially.
+  - The fix was easy, just using a ternary operator to check for null, and returning 0.
+
+## 11/24
+- Added Facebook Parser Skeleton.
+  - We decided to add another data source and picked Facebook.
+  - Because the parsing system uses a Parser interface it was very easy to add the skeleton.
+  - All I did was create a new class that implements the interface then added a button to the upload screen.
+  - I was unable to implement the parser because I do not use Facebook so my account had no data in it.
+
+## 11/28
+- Added result graph.
+  - Added a result graph that shows a graph similar to the python version, but inside the app.
+  - This was done using the [charts_flutter](https://pub.dev/packages/charts_flutter) package.
+  - The color of the points corresponds to the level and is used from the **PyramidPage** class.
+
