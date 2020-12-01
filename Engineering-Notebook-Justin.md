@@ -86,6 +86,17 @@
   - Finished adding content to the help pages.
   - Added content to the README of the GitHub repository such as how to use, how to install, description.
 
+Saturday 11/28: 2 hours
+  - Worked on SDS document fixing the document based on Dr. Akbas and Juan's feedback.
+
+- Sunday 11/29: 3 hours
+  - Worked on SRS document fixing the document based on Dr. Akbas and Juan's feedback.
+
+- Monday 11/30: 7 hours
+  - Worked on the final fixes for the SDS and SRS.
+  - Fixed the Test Plan based on feedback given.
+  - Final touches and polished all documents before final submission.
+
 
 # Standup Meeting Outline
 - Tuesday 10/20: 
