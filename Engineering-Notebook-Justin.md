@@ -1,4 +1,12 @@
-# Personal Contributions
+# Spring 2021
+
+## Personal Contributions
+
+## Standup Meeting Outline
+
+# Fall 2020
+
+## Personal Contributions
 - Monday 9/21:
   - Implemented Python code to programmatically create mock data for testing our app.
 
@@ -98,7 +106,7 @@ Saturday 11/28: 2 hours
   - Final touches and polished all documents before final submission.
 
 
-# Standup Meeting Outline
+## Standup Meeting Outline
 - Tuesday 10/20: 
   - Improve the UI of the app to help increase functionality and usability. 
   - Add more tabs to navigation bar for future pages that will be added.
