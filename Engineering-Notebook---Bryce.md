@@ -127,3 +127,10 @@ Red is V1 Blue is V2
   - This was done using the [charts_flutter](https://pub.dev/packages/charts_flutter) package.
   - The color of the points corresponds to the level and is used from the **PyramidPage** class.
 
+## 2/18
+- Still working on Emotion judging.
+  - Uses a neural network to attempt to judge emotion for each entry.
+  - Using a pretrained network trained on imbd reviews.
+  - Code is built around tensor-flow lite models.
+  - The model is working but still needs more testing and to be implemented.
+
