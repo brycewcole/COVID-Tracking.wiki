@@ -134,3 +134,7 @@ Red is V1 Blue is V2
   - Code is built around tensor-flow lite models.
   - The model is working but still needs more testing and to be implemented.
 
+## 2/19
+- Finished writing some tests for the neural network.
+  - The tests now run on an integration testing framework, I wanted to run it on the unit testing framework but that proved to be too difficult to load assets remotely.
+  - I ran some tests on the model, it still needs a lot of work but the base is there.
