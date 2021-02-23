@@ -18,11 +18,11 @@
 - 2/10: 2.5 hours
   - Worked on SRS V1
 
-2/11: 1.5 hours
+- 2/11: 1.5 hours
   - Worked with the new team members on debugging issues when trying to run the app.
   - Worked on SRS V1, proof-read it, then submitted it
 
-2/16: 1 hour
+- 2/16: 1 hour
   - Worked with the new team members on debugging issues when trying to run the app.
 
 - 2/17: 2.5 hours
