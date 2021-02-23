@@ -45,12 +45,16 @@
     and the value should be right aligned.
   - Looked into changing the main icon for the app.
 
+- Tuesday 2/23: .5 hour
+  - Helped Teja get the CDC Guidelines page created and added to the navigation bar
 
 
 <br />
 
 ## Standup Meeting Outline
-
+- Tuesday 2/23:
+  - What we will do for the Sprint Demo. Make sure we have our vision for the next sprint and the end of the semester, including what we want to have 
+    delivered by then.
 
 
 
