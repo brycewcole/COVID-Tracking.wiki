@@ -1,9 +1,16 @@
 # Spring 2021
 
 ## Personal Contributions
-- Monday 2/23:
+- Monday 2/23: 4.5 hours
   - Attempted to fix the bug issue with the delete data source feature. I found this to be very difficult due the way the page was designed. I will seek 
-    help from the group about the issue but I believe the page may need a full redesign to fully fix these bugs.
+    help from the group about the issue but I believe the page may need a full redesign to fully fix these bugs. The page itself has strange bugs. The 
+    delete buttons do work but the user may need to hit them multiple times for them to be deleted.
+  - Removed the welcome page from the app.
+  - Added the redirect so that once the user uploads their data source they are redirected to the home page of the app.
+  - Found a bug with the edit weight dialog box. If the dialog box is open and the user clicks outside of it, it results in a display error.
+  - Centered aligned the title of the edit weight dialog box pop up.
+  - Added an issue to fix the alignment of the card on the Weights tab to help create better clarity to the user. The weight name should be left aligned 
+    and the value should be right aligned.
 
 ## Standup Meeting Outline
 
