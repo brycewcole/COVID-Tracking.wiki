@@ -1,6 +1,9 @@
 # Spring 2021
 
 ## Personal Contributions
+- Monday 2/23:
+  - Attempted to fix the bug issue with the delete data source feature. I found this to be very difficult due the way the page was designed. I will seek 
+    help from the group about the issue but I believe the page may need a full redesign to fully fix these bugs.
 
 ## Standup Meeting Outline
 
