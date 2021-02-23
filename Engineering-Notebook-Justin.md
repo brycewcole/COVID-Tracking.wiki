@@ -1,6 +1,38 @@
 # Spring 2021
 
 ## Personal Contributions
+- 2/2: 1.5 hours
+  - Met with the team and began to explain the project to them
+  - Added the new team members to the GitHub repository and the documentation from last semester
+
+- 2/3: 1 hour
+  - Worked on the product backlog
+
+- 2/4: 1 hour
+  - Finalized the product backlog
+  - Created the product vision for the sprint and the semester
+
+- 2/9: 1 hour
+  - Worked with the new team members on setting up Android Studio, Dart, and Flutter
+
+- 2/10: 2.5 hours
+  - Worked on SRS V1
+
+2/11: 1.5 hours
+  - Worked with the new team members on debugging issues when trying to run the app.
+  - Worked on SRS V1, proof-read it, then submitted it
+
+2/16: 1 hour
+  - Worked with the new team members on debugging issues when trying to run the app.
+
+- 2/17: 2.5 hours
+  - Worked on SDS V1.
+  - Read Jonah's code from semester 1 on the upload page and how the delete function works.
+
+- 2/18: 3.5 hours
+  - Worked on the SDS V1, added the finishing touches/proof-reading, then submitted it.
+  - Helped Teja with errors in Android Studio when trying to run the app.
+
 - Monday 2/23: 4.5 hours
   - Attempted to fix the bug issue with the delete data source feature. I found this to be very difficult due the way the page was designed. I will seek 
     help from the group about the issue but I believe the page may need a full redesign to fully fix these bugs. The page itself has strange bugs. The 
@@ -11,8 +43,16 @@
   - Centered aligned the title of the edit weight dialog box pop up.
   - Added an issue to fix the alignment of the card on the Weights tab to help create better clarity to the user. The weight name should be left aligned 
     and the value should be right aligned.
+  - Looked into changing the main icon for the app.
+
+
+
+<br />
 
 ## Standup Meeting Outline
+
+
+
 
 <br />
 <br />
