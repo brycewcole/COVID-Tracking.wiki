@@ -2,7 +2,7 @@
 
 ## Personal Contributions
 
-## Standup Meeting Outline  
+## Standup Meeting Outline\\
 
 
 # Fall 2020
