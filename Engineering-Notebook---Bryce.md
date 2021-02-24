@@ -163,4 +163,4 @@ Red is V1 Blue is V2
   - The tests now run on an integration testing framework, I wanted to run it on the unit testing framework but that proved to be too difficult to load assets remotely.
   - I ran some tests on the model, it still needs some work but the base is there.
 Here are some of the tests I ran:
-https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/demo.png
+![](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/demo.png)
