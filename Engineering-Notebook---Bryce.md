@@ -128,11 +128,11 @@ Red is V1 Blue is V2
   - The color of the points corresponds to the level and is used from the **PyramidPage** class.
 
 ## 1/25
-- Implemented and Integrated Custom K-Means Algo
+- Implemented and Integrated Custom K-Means Algorithm
   - K Means clustering is used to determine groups of objects, in our case we will use it to look for logarithmic groups in the resulting contact graph.
-  - K Means is an NP-Hard level solution and multiple ways exist. A library for Dart (the language we are using) exists but only handles 2D graphs. While our result looks 2D it is really just 1D. The only axis that matters is the score. Because of this it felt silly to use the library so I implemented my own.
+  - K Means is an NP-Hard level solution and multiple ways exist. A library for Dart (the language we are using) exists but only handles 2D graphs. While our result looks 2D it is really just 1D. The only axis that matters is the score. Because of this it felt silly to use the library so I implemented my own that will handle 1D.
   - I read about several different approaches to solving the issue and decided on the following algorithm:
-  1. Pick K random points
+  1. pick K random points
   2. identify inputs close to each point
   3. calculate mean of each cluster
   4. redo identify step with new mean
@@ -141,7 +141,8 @@ Red is V1 Blue is V2
   7. repeat x times
   8. return best result.
 
-  - This was a fairly complex algorithm that had many opportunities to go haywire. Because of this one of the first things was to create a small unit test that uses an already solved example that I can check off of. I then could run this throughout to test if I was introducing errors.
+  - This was a fairly complex algorithm that had many opportunities to go haywire. Because of this one of the first things was to create a small unit test that uses an already solved example that I can check off of. I then could run this throughout to test if I was introducing errors. After that I integrated the algorithm to the main code base.
+
 `void main() { 
   test("Check for similar k-means results.", () { 
     List<double> x = [4.0, 4.1, 4.2, -50, 200.2, 200.4, 200.9, 5, 100, 102]; 
@@ -160,4 +161,6 @@ Red is V1 Blue is V2
 ## 2/19
 - Finished writing some tests for the neural network.
   - The tests now run on an integration testing framework, I wanted to run it on the unit testing framework but that proved to be too difficult to load assets remotely.
-  - I ran some tests on the model, it still needs a lot of work but the base is there.
+  - I ran some tests on the model, it still needs some work but the base is there.
+Here are some of the tests I ran:
+https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/demo.png
