@@ -25,8 +25,5 @@ Looked into Flutter tutorials on creating new pages and worked on debugging issu
 
 Worked on the SDS V1, edited the system architecture section
 
-Monday 2/23: 4.5 hours
-Worked on adding CDC guidelines page
-
-Tuesday 2/23: .5 hour
-Added CDC guidelines page to the Navigation Bar
+2/23: 4.5 hours
+Worked on adding CDC guidelines page and added to the Navigation Bar
