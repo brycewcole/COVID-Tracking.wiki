@@ -20,5 +20,3 @@
 
 ### 2/25/21:
 * Sprint 1 demo is today; contributed my portion to the demo slides pertaining to the location data research.
-
-init
