@@ -48,6 +48,12 @@
 - Tuesday 2/23: .5 hour
   - Helped Teja get the CDC Guidelines page created and added to the navigation bar
 
+- Wednesday 2/24: 1 hour
+  - Helped Victoria with troubleshooting Android Studio and Flutter issues
+
+- Thursday 2/25: 1 hour
+  - Worked on Sprint Demo presentation
+
 
 <br />
 
