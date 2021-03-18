@@ -34,14 +34,16 @@
   - Helped Teja with errors in Android Studio when trying to run the app.
 
 - Monday 2/23: 4.5 hours
-  - Attempted to fix the bug issue with the delete data source feature. I found this to be very difficult due the way the page was designed. I will seek 
+  - Attempted to fix the bug issue with the delete data source feature. I found this to be very difficult due the way the page was designed. I will 
+    seek 
     help from the group about the issue but I believe the page may need a full redesign to fully fix these bugs. The page itself has strange bugs. The 
     delete buttons do work but the user may need to hit them multiple times for them to be deleted.
   - Removed the welcome page from the app.
   - Added the redirect so that once the user uploads their data source they are redirected to the home page of the app.
   - Found a bug with the edit weight dialog box. If the dialog box is open and the user clicks outside of it, it results in a display error.
   - Centered aligned the title of the edit weight dialog box pop up.
-  - Added an issue to fix the alignment of the card on the Weights tab to help create better clarity to the user. The weight name should be left aligned 
+  - Added an issue to fix the alignment of the card on the Weights tab to help create better clarity to the user. The weight name should be left 
+    aligned 
     and the value should be right aligned.
   - Looked into changing the main icon for the app.
 
@@ -68,9 +70,11 @@
 - Wednesday 3/17: 3.5 hours
   - Fixed a bug where if the user opened a dialog box on the Weights page to change the value of a weight then clicked outside the dialog box it would 
     cause an error which nullified the card for that weight. Now the user cannot click outside of the dialog box and therefore cannot cause the error.
-  - Changed the default algorithm weights to be more appropriate for each type of communication. Will discuss these weights further with the rest of the 
-    team.
+  - Changed the default algorithm weights to be more appropriate for each type of communication. Will discuss these weights further with the rest of 
+    the team.
   - Changed some of the formatting on the help page to be clearer as well as more informational.
+  - Changed the text alignment for the cards on the weights page so they are uniform which should help make them easier to read. I also upped the font 
+    size and made the text bold to help ease readability.
 
 <br />
 
