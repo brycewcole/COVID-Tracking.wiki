@@ -54,6 +54,23 @@
 - Thursday 2/25: 1 hour
   - Worked on Sprint Demo presentation
 
+- Thursday 3/4: 1 hour
+  - Worked on SRS v2.
+
+- Thursday 3/11: 1.5 hours
+  - Worked on Test Plan v1.
+
+- Tuesday 3/16: 2.5 hours
+  - Worked on fixes bugs that were only affecting my machine and were related to uploading the data and running the algorithm. The issues ended up being 
+    related to using a higher version of the Android SDK than a dependency the project was using, multiDex not being enabled, the android tensorflow 
+    tflite files not being installed, and some various other issues.
+
+- Wednesday 3/17: 3.5 hours
+  - Fixed a bug where if the user opened a dialog box on the Weights page to change the value of a weight then clicked outside the dialog box it would 
+    cause an error which nullified the card for that weight. Now the user cannot click outside of the dialog box and therefore cannot cause the error.
+  - Changed the default algorithm weights to be more appropriate for each type of communication. Will discuss these weights further with the rest of the 
+    team.
+  - Changed some of the formatting on the help page to be clearer as well as more informational.
 
 <br />
 
