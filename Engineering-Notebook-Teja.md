@@ -37,6 +37,11 @@ Tuesday 3/2: 1 hour
 
 Worked on SRS v2 and proofread the requirements doc
 
+Thursday 3/4: 1 hour
+
+Researched different methods of adding videos
+
+
 Thursday 3/9 3 hours 
 
 Researched different methods of adding images, one method is from reading from files and other method is doing through web and I practiced writing my own test code to understand the structure. 
