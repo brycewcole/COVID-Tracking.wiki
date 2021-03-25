@@ -76,6 +76,17 @@
   - Changed the text alignment for the cards on the weights page so they are uniform which should help make them easier to read. I also upped the font 
     size and made the text bold to help ease readability.
 
+- Thursday 3/18: .5 hours
+  - Worked on the SDS v2.
+
+- Sunday 3/21: 1 hour
+  - Worked with Teja on how to add imagines into the page.
+ 
+- Wednesday 3/24: 1 hour
+  - Worked with Teja fixing a pixel overflow error he was having which was fixed by implementing a scrollable list view instead of a non-scrollable 
+    single page. 
+  - Helped him determine how to best implement embedded videos into his page.
+
 <br />
 
 ## Standup Meeting Outline
