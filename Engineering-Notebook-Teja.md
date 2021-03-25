@@ -56,7 +56,7 @@ Tuesday 3/23: .5 hours
 
 Worked on adjusting code to have images with the captions.Also started researching on adding embedded videos to a flutter page and started to work on adding the youtube embedded videos to the page 
 
-Thursday 3/25: 1 hour
+Thursday 3/25: 2.5 hour
 
 Worked with Justin to fix a pixel overflow error I was having which was fixed by implementing a scrollable list view instead of a non-scrollable single page.
 Helped him determine how to best implement embedded videos into his page. Error was due to having center widgets method instead of listview method. Worked on the sprint demo presentation to add my conttribution and next sprint goals. 
