@@ -39,7 +39,7 @@ Worked on SRS v2 and proofread the requirements doc
 
 Thursday 3/4: 1 hour
 
-Researched different methods of adding videos
+Researched different methods of adding videos to the page
 
 
 Thursday 3/9 3 hours 
