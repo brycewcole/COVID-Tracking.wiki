@@ -164,3 +164,22 @@ Red is V1 Blue is V2
   - I ran some tests on the model, it still needs some work but the base is there.
 Here are some of the tests I ran:
 ![](https://raw.githubusercontent.com/TrackSpike/COVID-Tracking/master/demo.png)
+
+## 3/11
+- Created the settings page to act as a link to the help page and the weights page.
+- Created a wrapper library for Shared Preferences.
+  - Previously Shared Preferences was async, which caused issues rendering in real time for the widgets.
+  - This wrapper class takes advantage of some of the cool language features of dart to cache a version of Shared Prefs to ensure non-async behavior for both reading and writing to Shared Prefs.
+
+## 3/14
+- Added serval new toggles built on Shared Prefs.
+  - "Use NN" toggles whether the emotion algorithm is used to help assist the scoring process. This is helpful for seeing the impact of the algorithm.
+  - "Presentation Mode" puts the app into presentation mode, which hides the names of users to ensure user privacy during presentations.
+  - "Use Log Scaling" toggles whether or not the graph should scale linearly or logarithmically. 
+- Added the ability to delete data sources.
+  - This was initially filed as a bug, but turns out it was just never completed last semester.
+
+## 3/15
+- Removed old globals code.
+- Removed old welcome screen code.
+- Added the ability to exclude names from algorithm.
