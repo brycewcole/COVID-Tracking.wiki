@@ -39,3 +39,9 @@
 ### 3/25/21:
 * Added finishing touches to the uploading portion of the location page. I wasn't able to get as much done as I had hoped, but the page now accepts file upload, similar to how it's done for the Upload Data page, for the purposes of gathering location data, and saves it to a file. Goals for sprint 3 will be to expand the page to work with Instagram, show the uploaded data, and display COVID case data relating to those locations.
 * Added my portion to the sprint 2 demo slides.
+
+### 4/6/21:
+* Added functionality for Instagram location data upload. There are still some bugs to work out, but the button and methods are all there.
+
+### 4/14/21:
+* Met with Teja to work out details regarding COVID case data (where to source the data from, how to access it, etc.), made good progress. We found a library that should work and a comprehensive dataset to pull from.
