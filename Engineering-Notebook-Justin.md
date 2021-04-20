@@ -87,14 +87,6 @@
     single page. 
   - Helped him determine how to best implement embedded videos into his page.
 
-<br />
-
-## Standup Meeting Outline
-- Tuesday 2/23:
-  - What we will do for the Sprint Demo. Make sure we have our vision for the next sprint and the end of the semester, including what we want to have 
-    delivered by then.
-
-
 
 <br />
 <br />
