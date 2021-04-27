@@ -65,3 +65,40 @@ Thursday 3/25: 2.5 hour
 
 Worked with Justin to fix a pixel overflow error I was having which was fixed by implementing a scrollable list view instead of a non-scrollable single page.
 Helped him determine how to best implement embedded videos into his page. Error was due to having center widgets method instead of listview method. Worked on the sprint demo presentation to add my conttribution and next sprint goals. 
+
+Tuesday 3/30 2.5 hour
+
+Conducted research on different strategies on how to fix performance issues of the images and videos. The three ways I looked at was having videos in a separate container without the text, not having images and videos in one container and the other way was to just reduce the number of videos. I had to pick the effective strategy and obviously it wasn't ideal to remove the images and videos. 
+
+Thursday 4/1 2 hours
+
+Continued reseraching on other strategies and looking at container syntax
+
+Tuesday 4/6 2 hours
+
+Tried implementing the strategy of having videos without the text in a separate container but it was still slow
+
+Thursday 4/8 2 hours
+
+Tried strategy of having videos and images in a separate container but only some videos were streaming
+
+Tuesday 4/13 1.5 hour
+
+Implemented the idea of having less containers as suggested by Bryce and have a few containers where videos, images and texts are together. This improved the performance and fixed streaming issues
+
+Thursday 4/15 1 hour
+
+Started researching on how to display COVID data onto Flutter screen. Started looking at the strategy of displaying the number of cases according to location using JSON file 
+
+Tuesday 4/20 1.5 hour
+
+Met with Jacob to discuss the idea of displaying JSON file COVID data. JSON file was found from GITHUB and COVID data is updated regularly 
+
+Thursday 4/22 2.5 Hour
+
+Wrote a source code that reads from the JSON file and displays onto the Flutter. This still needs to be fine tuned and developed as Jacob has to work on incorporating on getting the data from the JSON file according to the location
+
+Tuesday 4/27 1 hour
+
+Worked on the presentation demo and practiced presenting my slides
+
