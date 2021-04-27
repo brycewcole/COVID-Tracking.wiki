@@ -87,6 +87,39 @@
     single page. 
   - Helped him determine how to best implement embedded videos into his page.
 
+- Thursday 4/1: 1.5 hours
+  - An error occurred when the Ego Network was calculated because the results overflew the area. To fix this i changed the space formatting to give it 
+    more room.
+  - Changed all majors buttons to be raised buttons and be blue. This gives them more emphasis since they are part of the main features of our app.
+  - To fix various Android related issues we have had I changed the minimum Android SDK version to 23 from 16.
+
+- Wednesday 4/7: 2.5 hours
+  - Updated some of the formatting and wording of the help pages.
+  - Updated the Test Plan and uploaded Test Plan v2.
+
+- Tuesday 4/13: 2.5 hours
+  - Finished updating the SDS and SRS and uploaded the final versions of both.
+
+- Tuesday 4/20: 3 hours
+  - Changed the name of the app that is displayed on the device
+  - Changed a few more buttons to be blue for consistency
+  - Updated the Test Plan and uploaded the final version
+  - Tried to get Flutter testing to work (Unit Tests/Integration Tests/Widget Tests). Due to the way our app is designed I could not find any examples 
+    that would fit the testing we needed to do and could not find a way to test our app. This is because our app has many screens that you can only get 
+    to through other screens and having prerequisites completed. This complexity makes our app very hard to automate tests on.
+
+- Thursday 4/22: 2.5 hours
+  - Updated the edit weight dialog box to show the name of the weight being edited.
+  - Fixed uneven spacing of buttons and text on the ego network page.
+  - Pushed fix to an issue that was preventing the app from launching. This issue was created due to an issue with the share results feature, more 
+    specifically the dependencies used to try to implement this feature.
+
+- Friday 4/23: 1 hour
+  - Updated wording and content of the 'Uploading Your Data' help page.
+
+- Monday 4/26: .5 hour
+  - Fixed an error that was preventing the app from launching by downgrading a version of a dependencies. This gave an error because not all memebers of 
+    the team were using an updated version of flutter that supported the higher dependency version.
 
 <br />
 <br />
