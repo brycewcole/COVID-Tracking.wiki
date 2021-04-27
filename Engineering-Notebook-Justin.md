@@ -117,9 +117,10 @@
 - Friday 4/23: 1 hour
   - Updated wording and content of the 'Uploading Your Data' help page.
 
-- Monday 4/26: .5 hour
+- Monday 4/26: 2 hours
   - Fixed an error that was preventing the app from launching by downgrading a version of a dependencies. This gave an error because not all memebers of 
     the team were using an updated version of flutter that supported the higher dependency version.
+  - Worked on the final demo presentation slides
 
 <br />
 <br />
