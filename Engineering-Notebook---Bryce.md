@@ -183,3 +183,39 @@ Here are some of the tests I ran:
 - Removed old globals code.
 - Removed old welcome screen code.
 - Added the ability to exclude names from algorithm.
+
+## 3/16
+- Added a log view option. This allows you to toggle either log or linear display for the ego network graph.
+
+# 3/23
+- Moved the upload page to a new button that is located on the display page. This should help the user navigate better through the application. It also should do a good job at categorizing the app into distinct areas, Algorithm, CDC guidelines, Location, Settings.
+- Removed the welcome screen.
+- Small fix to ensure highlighting on tabs.
+
+# 3/25
+- Helped teja and moved images to the correct folder.
+
+# 4/11
+- Cleaned up code on the upload page.
+- Improved error catching for the algorithm.
+
+# 4/14
+- Added a button and file for the share results feature. This should give Victoria a good place to start.
+
+# 4/15
+- Finally fixed the low data algorithm bug. It had to do with Dart's firstWhere method, and calling that on an array with no data in it. It was failing silently. Dart has a new "null safety" feature similar to typescript, that would be something interesting to look into for the next project.
+
+# 4/20
+- Added the time based calculation. It allows you to essentially go back in time with a date selector and see your ego network at that time.
+- Utilized the new time feature to create the animated graph with 4 years of social media data in there. 
+- The animation uses mat plot lib and pandas to animate.
+- Time based is off by default and can be turned on by a switch in the settings.
+
+# 4/23
+- Added the framework for displaying the location data as a listview in flutter. 
+
+# 4/26
+- Bug fix (another "null" issue). Was fixed by checking for both "empty" and "null".
+
+# 4/27
+- Recorded demo and made slides.
